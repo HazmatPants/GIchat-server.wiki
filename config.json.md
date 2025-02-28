@@ -1,5 +1,3 @@
-# `config.json`
-
 The `config.json` file is used to configure your GIchat server, like the IP address and port.
 
 ## Options
